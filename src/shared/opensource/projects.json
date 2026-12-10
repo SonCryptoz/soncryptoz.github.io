@@ -80,35 +80,38 @@
             ]
         },
         {
-            "id": "R_kgDOOxw2JA",
-            "name": "realtime-chat-app",
-            "createdAt": "May 28, 2025",
-            "url": "https://realtime-chat-app-sage-xi.vercel.app",
-            "repo": "https://github.com/SonCryptoz/realtime-chat-app",
-            "description": "A full-stack real-time messaging application with instant sync powered by Socket.io, online user tracking, and persistent chat history stored in MongoDB.",
+            "id": "R_kgXTeocwT6",
+            "name": "threads-clone-f8",
+            "createdAt": "October 26, 2026",
+            "url": "https://k20-react-threads-clone.vercel.app",
+            "repo": "https://github.com/SonCryptoz/k20-react-threads-clone",
+            "description": "A Threads-inspired social media platform for sharing posts, replies, reposts, and media. Features optimistic UI updates, infinite scroll, Axios refresh-token queuing, and post-to-image export.",
             "images": [
-                "../../assets/images/chat-2.png",
-                "../../assets/images/chat-1.png",
-                "../../assets/images/chat-3.png",
-                "../../assets/images/chat-4.png"
+                "../../assets/images/threads-1.png",
+                "../../assets/images/threads-2.png",
+                "../../assets/images/threads-3.png",
+                "../../assets/images/threads-4.png",
+                "../../assets/images/threads-5.png",
+                "../../assets/images/threads-6.png",
+                "../../assets/images/threads-7.png"
             ],
             "isFork": false,
             "languages": [
-                { "name": "ReactJS", "iconifyClass": "logos:react" },
-                { "name": "JavaScript", "iconifyClass": "logos-javascript" },
+                {
+                    "name": "React",
+                    "iconifyClass": "logos:react"
+                },
                 {
                     "name": "TailwindCSS",
                     "iconifyClass": "vscode-icons:file-type-tailwind"
                 },
-                { "name": "NodeJS", "iconifyClass": "logos:nodejs-icon" },
                 {
-                    "name": "ExpressJS",
-                    "iconifyClass": "skill-icons:expressjs-dark"
+                    "name": "shadcn/ui",
+                    "iconifyClass": "bxl:shadcn-ui"
                 },
-                { "name": "Socket.io", "iconifyClass": "logos:socket-io" },
                 {
-                    "name": "MongoDB",
-                    "iconifyClass": "vscode-icons:file-type-mongo"
+                    "name": "JavaScript",
+                    "iconifyClass": "logos-javascript"
                 }
             ]
         },
@@ -186,6 +189,39 @@
                 {
                     "name": "AI Image/Video Models",
                     "iconifyClass": "streamline-color:ai-edit-spark-flat"
+                }
+            ]
+        },
+        {
+            "id": "R_kgDOOxw2JA",
+            "name": "realtime-chat-app",
+            "createdAt": "May 28, 2025",
+            "url": "https://realtime-chat-app-sage-xi.vercel.app",
+            "repo": "https://github.com/SonCryptoz/realtime-chat-app",
+            "description": "A full-stack real-time messaging application with instant sync powered by Socket.io, online user tracking, and persistent chat history stored in MongoDB.",
+            "images": [
+                "../../assets/images/chat-2.png",
+                "../../assets/images/chat-1.png",
+                "../../assets/images/chat-3.png",
+                "../../assets/images/chat-4.png"
+            ],
+            "isFork": false,
+            "languages": [
+                { "name": "ReactJS", "iconifyClass": "logos:react" },
+                { "name": "JavaScript", "iconifyClass": "logos-javascript" },
+                {
+                    "name": "TailwindCSS",
+                    "iconifyClass": "vscode-icons:file-type-tailwind"
+                },
+                { "name": "NodeJS", "iconifyClass": "logos:nodejs-icon" },
+                {
+                    "name": "ExpressJS",
+                    "iconifyClass": "skill-icons:expressjs-dark"
+                },
+                { "name": "Socket.io", "iconifyClass": "logos:socket-io" },
+                {
+                    "name": "MongoDB",
+                    "iconifyClass": "vscode-icons:file-type-mongo"
                 }
             ]
         }
