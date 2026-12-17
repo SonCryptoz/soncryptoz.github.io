@@ -18,12 +18,15 @@ const seo = {
 const greeting = {
     title: "Nguyen Son",
     logo_name: "Nson",
-    nickname: "Website Developer",
+    nickname: "Website & AI Automation Developer",
     subTitle: [
         "Designing websites faster than you can say 'HTML'",
+        "Automating workflows faster than you can say 'API'",
         "Making the web look good and work better",
+        "Building web apps powered by AI",
         "Fixing bugs and taking names",
-        "I Google things like a Pro"
+        "Turning repetitive tasks into smart pipelines",
+        "I prompt, debug, and Google things like a Pro",
     ],
     resumeLink:
         "https://drive.google.com/file/d/1lTdZE6SwuzY5tiJbjb552EcAMLBSE5rM/view?usp=sharing", // link cv
@@ -61,8 +64,61 @@ const socialMediaLinks = [
 const skills = {
     data: [
         {
+            title: "AI Automation & Pipelines",
+            fileName: "AiautomationImg",
+            skills: [
+                "Building automated AI workflows pipelines using Python, FastAPI, and Temporal.",
+                "Implementing RAG (Retrieval-Augmented Generation) and semantic search with PostgreSQL/pgvector and LLM APIs.",
+                "Integrating third-party services (RESTful APIs, TMDB, webhooks) to turn manual tasks into reliable workflows.",
+            ],
+            softwareSkills: [
+                {
+                    skillName: "Python",
+                    fontAwesomeClassname: "logos:python",
+                    style: {
+                        color: "#3776AB",
+                    },
+                },
+                {
+                    skillName: "FastAPI",
+                    fontAwesomeClassname: "simple-icons:fastapi",
+                    style: {
+                        color: "#009688",
+                    },
+                },
+                {
+                    skillName: "PostgreSQL",
+                    fontAwesomeClassname: "devicon-plain:postgresql",
+                    style: {
+                        color: "#31648C",
+                    },
+                },
+                {
+                    skillName: "OpenAI",
+                    fontAwesomeClassname: "simple-icons:openai",
+                    style: {
+                        color: "#FFFFFF",
+                    },
+                },
+                {
+                    skillName: "Google Gemini",
+                    fontAwesomeClassname: "logos:google-gemini-icon",
+                    style: {
+                        color: "#2F81F7",
+                    },
+                },
+                {
+                    skillName: "Anthropic Claude",
+                    fontAwesomeClassname: "simple-icons:claude",
+                    style: {
+                        color: "#D57358",
+                    },
+                },
+            ],
+        },
+        {
             title: "Front-End Development",
-            fileName: "FullStackImg",
+            fileName: "FrontendImg",
             skills: [
                 "Building responsive, high-performance web applications using React, Next.js, TypeScript, and Tailwind CSS.",
                 "Optimizing page load speed, SEO, and ensuring seamless cross-device compatibility.",
@@ -131,7 +187,7 @@ const skills = {
         },
         {
             title: "Back-End Development",
-            fileName: "DataScienceImg",
+            fileName: "BackendImg",
             skills: [
                 "Developing scalable RESTful APIs with Node.js and Express for production applications.",
                 "Designing and optimizing relational and NoSQL databases using MongoDB, MySQL, and PostgreSQL.",
@@ -245,10 +301,8 @@ const experience = {
             experiences: [
                 {
                     title: "Front-End Developer Intern",
-                    company:
-                        "Nam Anh Digital Media & Technology Co., Ltd.",
-                    company_url:
-                        "https://github.com/SonCryptoz/Nhom-Kinh-Nhat-Kim",
+                    company: "Nam Anh Digital Media & Technology Co., Ltd.",
+                    company_url: "https://github.com/SonCryptoz/Nhom-Kinh-Nhat-Kim",
                     logo_path: "nhat-kim-logo.png",
                     duration: "February 16, 2025",
                     location: "Hai Duong, Vietnam",
@@ -258,10 +312,8 @@ const experience = {
                 },
                 {
                     title: "Front-End Developer Intern",
-                    company:
-                        "Nam Anh Digital Media & Technology Co., Ltd.",
-                    company_url:
-                        "https://github.com/SonCryptoz/Linh-Kien-Nam-Anh",
+                    company: "Nam Anh Digital Media & Technology Co., Ltd.",
+                    company_url: "https://github.com/SonCryptoz/Linh-Kien-Nam-Anh",
                     logo_path: "namanh_logo.png",
                     duration: "January 2, 2025",
                     location: "Hai Duong, Vietnam",
@@ -271,8 +323,7 @@ const experience = {
                 },
                 {
                     title: "Product Marketing & Promotion",
-                    company:
-                        "Nam Anh Digital Media & Technology Co., Ltd.",
+                    company: "Nam Anh Digital Media & Technology Co., Ltd.",
                     company_url: "#",
                     logo_path: "social_media.png",
                     duration: "November 24, 2024",
@@ -290,7 +341,7 @@ const experience = {
 const projectsHeader = {
     title: "Projects",
     description:
-        "A showcase of Full-Stack, Front-End, and Back-End web applications I have built and deployed, utilizing ReactJS, NodeJS, MongoDB, and modern web technologies.",
+        "A showcase of AI automation pipelines and full-stack web applications I have built and deployed, and modern web technologies.",
     avatar_image_path: "projects_image.svg",
 };
 
